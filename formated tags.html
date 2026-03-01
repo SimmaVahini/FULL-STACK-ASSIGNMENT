@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ultimate Movie Hub</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom, #f9f9f9, #e0e0f8);
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #222;
+            color: #fff;
+            padding: 25px 0;
+            text-align: center;
+        }
+        nav {
+            background-color: #444;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: #fff;
+            margin: 0 12px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+        article {
+            background-color: #fff;
+            margin: 15px;
+            padding: 15px;
+            border-radius: 10px;
+            width: 250px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.15);
+        }
+        h1, h2, h3 {
+            color: #d42a2a;
+        }
+        img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        footer {
+            background-color: #222;
+            color: #fff;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 25px;
+            position: relative;
+        }
+        mark { background-color: #ffeb3b; }
+        code { background-color: #f4f4f4; padding: 2px 5px; border-radius: 4px; }
+        kbd { background-color: #eee; padding: 2px 4px; border-radius: 3px; }
+        button {
+            margin-top: 10px;
+            padding: 8px 14px;
+            border: none;
+            border-radius: 5px;
+            background-color: #d42a2a;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #a31f1f;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Ultimate Movie Hub</h1>
+        <p>Your guide to trending movies & shows <mark>2026 Edition</mark></p>
+    </header>
+
+    <nav>
+        <a href="#action">Action</a>
+        <a href="#comedy">Comedy</a>
+        <a href="#drama">Drama</a>
+        <a href="#trivia">Trivia</a>
+    </nav>
+
+    <main>
+        <!-- Action Section -->
+        <section id="action">
+            <h2>Action Movies</h2>
+
+            <article>
+                <h3>Speed Chase</h3>
+                <img src="https://via.placeholder.com/250x150.png?text=Speed+Chase" alt="Speed Chase Movie">
+                <p><b>Year:</b> 2026 <br> <i>Director:</i> Jane Doe</p>
+                <p><em>Thrilling car chases guaranteed!</em></p>
+                <p>Rating: <abbr title="Internet Movie Database">IMDB</abbr> 8.2/10</p>
+            </article>
+
+            <article>
+                <h3>Sky Warriors</h3>
+                <img src="https://via.placeholder.com/250x150.png?text=Sky+Warriors" alt="Sky Warriors Movie">
+                <p><b>Year:</b> 2025 <br> <i>Director:</i> John Smith</p>
+                <p><em>Air battles and suspense!</em></p>
+                <p>Rating: <abbr title="Internet Movie Database">IMDB</abbr> 7.9/10</p>
+            </article>
+        </section>
+
+        <!-- Comedy Section -->
+        <section id="comedy">
+            <h2>Comedy Hits</h2>
+
+            <article>
+                <h3>Laugh Out Loud</h3>
+                <img src="https://via.placeholder.com/250x150.png?text=LOL+Movie" alt="Laugh Out Loud Movie">
+                <p>Release: 2026 <br> <em>Stars:</em> Anna Lee, Max Brown</p>
+                <p><strong>Fun for the whole family!</strong></p>
+            </article>
+
+            <article>
+                <h3>Prank Masters</h3>
+                <img src="https://via.placeholder.com/250x150.png?text=Prank+Masters" alt="Prank Masters Movie">
+                <p>Release: 2025 <br> <em>Stars:</em> Chris Green, Lily White</p>
+                <p>Tickets code: <code>PRANK2026</code></p>
+            </article>
+        </section>
+
+        <!-- Trivia Section -->
+        <section id="trivia">
+            <h2>Movie Trivia</h2>
+            <ul>
+                <li>The longest action scene lasted 5<sup>th</sup> hour of shooting.</li>
+                <li><del>Original release</del> <ins>Updated premiere date</ins> set for summer 2026.</li>
+                <li>Use <kbd>Ctrl + P</kbd> to print your tickets.</li>
+                <li><small>Fun fact: All cars in Speed Chase were real, no CGI!</small></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        Developed by <strong>SIMMA VAHINI R</strong><br>
+        <button onclick="alert(`Tags used in this page:\n
+html, head, meta, title, style, body, header, h1, p, mark, nav, a, main, section, h2, article, h3, img, b, i, em, abbr, strong, code, sup, del, ins, kbd, small, footer, button`)">
+            View HTML Tags Used
+        </button>
+    </footer>
+
+</body>
+</html>

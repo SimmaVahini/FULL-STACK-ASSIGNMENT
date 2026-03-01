@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grade Calculator</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #f4f7f6;
+            text-align: center;
+            padding-top: 80px;
+        }
+
+        .container {
+            background: white;
+            width: 400px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        input {
+            padding: 8px;
+            margin: 8px;
+            width: 80%;
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        #result {
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 14px;
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Grade Calculator</h2>
+
+    <input type="number" id="m1" placeholder="Enter Mark 1"><br>
+    <input type="number" id="m2" placeholder="Enter Mark 2"><br>
+    <input type="number" id="m3" placeholder="Enter Mark 3"><br><br>
+
+    <button onclick="calculateGrade()">Calculate</button>
+
+    <p id="result"></p>
+</div>
+
+<div class="footer">
+    Developed by <b>SIMMA VAHINI R</b>
+</div>
+
+<script>
+
+// -------- USER-DEFINED FUNCTION --------
+function calculateAverage(a, b, c) {
+    return (a + b + c) / 3;
+}
+
+// -------- MAIN FUNCTION --------
+function calculateGrade() {
+
+    let mark1 = parseFloat(document.getElementById("m1").value);
+    let mark2 = parseFloat(document.getElementById("m2").value);
+    let mark3 = parseFloat(document.getElementById("m3").value);
+
+    if(isNaN(mark1) || isNaN(mark2) || isNaN(mark3)) {
+        alert("Please enter valid marks!");
+        return;
+    }
+
+    // Calling user-defined function
+    let avg = calculateAverage(mark1, mark2, mark3);
+
+    // -------- STANDARD FUNCTIONS --------
+    let roundedAvg = Math.round(avg);
+    let highest = Math.max(mark1, mark2, mark3);
+    let lowest = Math.min(mark1, mark2, mark3);
+
+    let grade;
+
+    if(roundedAvg >= 90) grade = "A+";
+    else if(roundedAvg >= 75) grade = "A";
+    else if(roundedAvg >= 60) grade = "B";
+    else if(roundedAvg >= 50) grade = "C";
+    else grade = "Fail";
+
+    document.getElementById("result").innerHTML =
+        "Average: " + roundedAvg + "<br>" +
+        "Highest Mark: " + highest + "<br>" +
+        "Lowest Mark: " + lowest + "<br>" +
+        "Grade: " + grade;
+}
+
+</script>
+
+</body>
+</html>
